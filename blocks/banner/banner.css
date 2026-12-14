@@ -1,0 +1,64 @@
+.banner {
+  background-color: #06c;
+  color: white;
+}
+
+.banner > div {
+  display: grid;
+  gap: 24px;
+  padding: 24px;
+}
+
+.banner .banner-image {
+  line-height: 0;
+}
+
+.banner .banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner .banner-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.banner .banner-content:only-child {
+  grid-column: 1 / -1;
+}
+
+.banner .banner-title h1,
+.banner .banner-title h2,
+.banner .banner-title h3,
+.banner .banner-title h4,
+.banner .banner-title h5,
+.banner .banner-title h6 {
+  margin: 0;
+  color: inherit;
+}
+
+.banner .banner-description p {
+  margin: 16px 0 0;
+}
+
+.banner .banner-cta {
+  margin-top: 24px;
+}
+
+.banner .banner-cta p {
+  margin: 0;
+}
+
+.banner .banner-cta a:any-link {
+  color: white;
+}
+
+@media (width >= 900px) {
+  .banner > div {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    padding: 40px;
+  }
+}
