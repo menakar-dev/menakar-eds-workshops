@@ -204,6 +204,15 @@ button.button.primary {
   color: var(--background-color);
 }
 
+a.button.primary::after,
+button.button.primary::after {
+  content: "\279C";
+  display: inline-block;
+  margin-left: 0.5em;
+  font-size: 1.1em;
+  line-height: 1;
+}
+
 a.button.primary:hover,
 a.button.primary:focus-visible,
 button.button.primary:hover,
